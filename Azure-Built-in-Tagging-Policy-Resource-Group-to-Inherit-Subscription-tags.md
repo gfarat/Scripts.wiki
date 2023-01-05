@@ -61,3 +61,6 @@ We need a Managed Identity because this has a modify effect
 Then go to Review + Create and Create
 
 Test the New Modify Policy
+
+
+Credits: https://debbiesmspowerbiazureblog.home.blog/2020/05/05/azure-built-in-tagging-policy-resource-group-to-inherit-subscription-tags/
